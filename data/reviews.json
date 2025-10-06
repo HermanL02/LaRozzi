@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "author": "Maria Santos",
+    "rating": 5,
+    "date": "2025-09-15",
+    "text": "Absolutely amazing Filipino food! The sisig was perfectly crispy and flavorful. Reminds me of home. Best Filipino restaurant in Halifax!",
+    "avatar": "MS"
+  },
+  {
+    "id": 2,
+    "author": "John MacDonald",
+    "rating": 5,
+    "date": "2025-09-10",
+    "text": "First time trying Filipino cuisine and I'm hooked! The staff were incredibly friendly and helped me choose dishes. The adobo was outstanding. Highly recommend!",
+    "avatar": "JM"
+  },
+  {
+    "id": 3,
+    "author": "Lisa Chen",
+    "rating": 5,
+    "date": "2025-09-05",
+    "text": "The lumpia is to die for! Great portions, reasonable prices, and the service was excellent. Will definitely be coming back for more.",
+    "avatar": "LC"
+  },
+  {
+    "id": 4,
+    "author": "Robert Wilson",
+    "rating": 4,
+    "date": "2025-08-28",
+    "text": "Really good authentic Filipino food. The pancit was delicious and the lechon kawali was crispy perfection. Atmosphere is cozy and welcoming.",
+    "avatar": "RW"
+  },
+  {
+    "id": 5,
+    "author": "Jennifer Reyes",
+    "rating": 5,
+    "date": "2025-08-20",
+    "text": "Finally, authentic Filipino food in Halifax! The kare-kare and sinigang taste just like my lola used to make. So happy this place exists!",
+    "avatar": "JR"
+  },
+  {
+    "id": 6,
+    "author": "Michael Brown",
+    "rating": 5,
+    "date": "2025-08-15",
+    "text": "Great food, great service, great prices! The halo-halo was the perfect dessert. This is now my go-to spot for Filipino cuisine.",
+    "avatar": "MB"
+  }
+]
